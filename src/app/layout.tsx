@@ -19,6 +19,10 @@ export const metadata: Metadata = {
   description:
     "NBA is a tube packaging manufacturer in Pakistan. Premium empty printed PE tubes, laminated tubes and aluminum tubes for cosmetic, skincare, pharmaceutical and oral care brands. Request a quote.",
   applicationName: siteConfig.name,
+  icons: {
+    icon: "/images/NBA_LOGO_3D.png",
+    apple: "/images/NBA_LOGO_3D.png",
+  },
   keywords: [
     "Tube Packaging Manufacturer in Pakistan",
     "PE Tube Manufacturer in Pakistan",

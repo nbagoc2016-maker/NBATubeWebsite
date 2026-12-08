@@ -32,11 +32,11 @@ const img = (src: string, alt: string, width = 1920, height = 1280): ImageAsset 
 export const images = {
   /* Hero + product category imagery */
   hero: img(
-    "/images/hero-composition.jpg",
+    "/images/hero-composition.png",
     "Premium printed PE, laminated and aluminum tubes standing together in a studio composition",
   ),
   pe: img(
-    "/images/pe-tubes.jpg",
+    "/images/pe-tubes.png",
     "Empty printed PE tubes in white and bright colors with flip-top, screw and nozzle caps",
   ),
   laminated: img(
@@ -80,29 +80,29 @@ export const images = {
     "Printed laminated oral care tubes in mint and aqua next to a toothbrush",
   ),
   hairCare: img(
-    "/images/hair-care.jpg",
+    "/images/hair-care.png",
     "Burgundy and gold printed hair care tubes on a dark marble salon counter",
   ),
   specialty: img(
-    "/images/specialty.jpg",
+    "/images/specialty.png",
     "Colorful specialty tubes with long nozzle tips for adhesives, art colors and gels",
   ),
 
   /* Extra gallery imagery */
   pastelPe: img(
-    "/images/stock/pexels-7256065.jpg",
+    "/images/stock/pexels-7256065.png",
     "Two pastel colored PE tubes with black caps against a pink background",
     1600,
     2400,
   ),
   whitePe: img(
-    "/images/stock/pexels-12024942.jpg",
+    "/images/stock/pexels-12024942.png",
     "Minimal white PE tube with a flip-top cap beside a white pump bottle",
     1600,
     1067,
   ),
   beigeTube: img(
-    "/images/stock/pexels-4735905.jpg",
+    "/images/stock/pexels-4735905.png",
     "Beige soft-touch tube with a gold cap on a white marble surface",
     1600,
     2400,

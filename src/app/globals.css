@@ -1,23 +1,30 @@
 @import "tailwindcss";
 
 @theme {
-  --color-navy: #101d2c;
-  --color-navy-950: #0a131e;
-  --color-navy-900: #0d1824;
-  --color-navy-800: #16283b;
-  --color-navy-700: #213a54;
-  --color-silver: #a8b0b8;
-  --color-silver-light: #dde1e5;
-  --color-gold: #c69b63;
-  --color-gold-dark: #a97f48;
-  --color-gold-light: #e6cfa9;
-  --color-paper: #f5f6f7;
+  /* Company brand colors */
+  --color-navy: #292929;
+  --color-navy-950: #111111;
+  --color-navy-900: #1c1c1c;
+  --color-navy-800: #292929;
+  --color-navy-700: #404040;
 
-  --font-sans: "Manrope Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI",
-    Roboto, sans-serif;
+  --color-silver: #aeb4ba;
+  --color-silver-light: #e5e7e9;
 
-  --shadow-soft: 0 24px 60px -24px rgba(16, 29, 44, 0.28);
-  --shadow-card: 0 1px 2px rgba(16, 29, 44, 0.04), 0 18px 40px -20px rgba(16, 29, 44, 0.22);
+  --color-gold: #0878d1;
+  --color-gold-dark: #0563ae;
+  --color-gold-light: #dceeff;
+
+  --color-paper: #f5f7f9;
+
+  /* Typography */
+  --font-sans: "Manrope Variable", ui-sans-serif, system-ui,
+    -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  /* Shadows */
+  --shadow-soft: 0 24px 60px -24px rgba(20, 40, 60, 0.16);
+  --shadow-card: 0 1px 2px rgba(20, 40, 60, 0.04),
+    0 18px 40px -20px rgba(20, 40, 60, 0.12);
 }
 
 @layer base {
@@ -34,7 +41,7 @@
   }
 
   body {
-    background: #fff;
+    background: #ffffff;
     color: var(--color-navy);
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
@@ -56,7 +63,7 @@
 
   ::selection {
     background: var(--color-gold);
-    color: var(--color-navy);
+    color: #ffffff;
   }
 
   :focus-visible {
@@ -71,18 +78,23 @@
   }
 }
 
-/* Subtle paper-grain overlay used on navy sections */
+/* Corporate dark background with blue glow */
 .bg-navy-grain {
   background-color: var(--color-navy);
   background-image:
-    radial-gradient(60rem 30rem at 85% -10%, rgba(198, 155, 99, 0.16), transparent 60%),
-    radial-gradient(40rem 24rem at -10% 110%, rgba(168, 176, 184, 0.1), transparent 60%);
+    radial-gradient(60rem 30rem at 85% -10%,
+      rgba(8, 120, 209, 0.20),
+      transparent 60%),
+    radial-gradient(40rem 24rem at -10% 110%,
+      rgba(174, 180, 186, 0.12),
+      transparent 60%);
 }
 
-/* Hide scrollbars on horizontal chip rows */
+/* Hide horizontal scrollbars */
 .no-scrollbar {
   scrollbar-width: none;
 }
+
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }

@@ -20,8 +20,8 @@
 
 const digits = (value: string) => value.replace(/\D/g, "");
 
-const whatsappNumber = digits(process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "923000000000");
-const phoneDisplay = process.env.NEXT_PUBLIC_BUSINESS_PHONE ?? "+92 300 0000000"; // PLACEHOLDER
+const whatsappNumber = digits(process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "923127131978");
+const phoneDisplay = process.env.NEXT_PUBLIC_BUSINESS_PHONE ?? "+92 312 7131978"; // PLACEHOLDER
 
 export const siteConfig = {
   name: "NBA",
@@ -36,10 +36,10 @@ export const siteConfig = {
   contact: {
     phoneDisplay,
     phoneHref: `tel:+${digits(phoneDisplay)}`,
-    email: process.env.NEXT_PUBLIC_BUSINESS_EMAIL ?? "sales@your-domain.com", // PLACEHOLDER
+    email: process.env.NEXT_PUBLIC_BUSINESS_EMAIL ?? "sales@nbaalco.com", // PLACEHOLDER
     address:
       process.env.NEXT_PUBLIC_BUSINESS_ADDRESS ??
-      "Factory address to be added — Industrial Area, City, Pakistan", // PLACEHOLDER
+      "Malhu Road, 17km Lahore-Sheikhupura Road, Pakistan", // PLACEHOLDER
     hours: "Monday – Saturday · 9:00 AM – 6:00 PM", // PLACEHOLDER
     /** Google Maps → Share → Embed a map → copy the `src` URL. Leave empty to show a placeholder. */
     mapEmbedUrl: process.env.NEXT_PUBLIC_MAP_EMBED_URL ?? "",
@@ -47,7 +47,7 @@ export const siteConfig = {
 
   whatsapp: {
     number: whatsappNumber,
-    display: process.env.NEXT_PUBLIC_WHATSAPP_DISPLAY ?? "+92 300 0000000", // PLACEHOLDER
+    display: process.env.NEXT_PUBLIC_WHATSAPP_DISPLAY ?? "+92 312 7131978", // PLACEHOLDER
     defaultMessage:
       "Hello NBA, I am interested in your tube packaging products. I would like to discuss my requirements.",
   },
